@@ -1,1 +1,14 @@
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FRdSJQJjMFKqcDvBXzyQ7jE%2FBlueprint-Manager%3Ftype%3Ddesign%26node-id%3D0%253A1%26mode%3Ddesign%26t%3Dr6SMq8QuwGOCWqst-1" allowfullscreen></iframe>
+<img width="965" alt="Screenshot 2024-05-06 at 21 35 10" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/41bea6a8-2a8d-477d-aba2-66b9fb396f85">
+<img width="916" alt="Screenshot 2024-05-06 at 21 35 29" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/8aa84898-b093-4760-9a4b-1fbc5b8fb280">
+<img width="949" alt="Screenshot 2024-05-06 at 21 35 37" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/c812d1db-df48-405a-8cc5-128f7b03eb52">
+<img width="904" alt="Screenshot 2024-05-06 at 21 35 49" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/7f7fcbcb-3816-4615-b623-b90fbb168431">
+<img width="909" alt="Screenshot 2024-05-06 at 21 35 58" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/cb50f36a-2761-47d9-a82e-a33f0634beea">
+<img width="909" alt="Screenshot 2024-05-06 at 21 36 07" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/4fef7ddd-5594-4ebd-a1bb-b08c12810db9">
+<img width="920" alt="Screenshot 2024-05-06 at 21 36 19" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/366fbe9c-a6d4-45da-b762-576d68a886de">
+<img width="918" alt="Screenshot 2024-05-06 at 21 36 27" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/a6edd94e-f3aa-48bc-858a-556022bc2b18">
+<img width="920" alt="Screenshot 2024-05-06 at 21 36 35" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/59c3f0b5-1f14-4a7f-adba-96786a1347a8">
+<img width="910" alt="Screenshot 2024-05-06 at 21 36 46" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/4664e754-4535-474f-af4e-0ae3d96727c8">
+<img width="914" alt="Screenshot 2024-05-06 at 21 36 55" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/fcc9c7a0-844c-46bf-9d5c-f8f55be7b009">
+<img width="917" alt="Screenshot 2024-05-06 at 21 37 02" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/172a292a-b6ab-4af2-8e5a-40d3e933dbd7">
+<img width="903" alt="Screenshot 2024-05-06 at 21 37 13" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/a7bb7957-6a81-4f5e-a81b-3d0dc48de482">
+<img width="912" alt="Screenshot 2024-05-06 at 21 37 22" src="https://github.com/Gitpiff/Blueprint-Manager/assets/64720348/5cffc388-87b2-4751-8c8d-ca06b98f5045">
